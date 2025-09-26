@@ -1,0 +1,4 @@
+com\zodiac\zodiac_app\model\Zodiac.class
+com\zodiac\zodiac_app\ZodiacAppApplication.class
+com\zodiac\zodiac_app\controller\ZodiacController.class
+com\zodiac\zodiac_app\repository\ZodiacRepository.class
